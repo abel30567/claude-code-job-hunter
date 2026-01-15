@@ -1,0 +1,161 @@
+# Job Hunter - Standard Questionnaire Answers
+# These answers are used by agents to fill out common application questions
+# TODO: Replace all placeholder values with your actual information
+
+# Personal Information
+personal:
+  first_name: "YOUR_FIRST_NAME"
+  last_name: "YOUR_LAST_NAME"
+  full_name: "YOUR_FULL_NAME"
+  email: "your.email@example.com"
+  phone: "(555) 123-4567"
+  phone_digits_only: "5551234567"
+  address:
+    city: "Your City"
+    state: "ST"
+    zip: "12345"
+    country: "United States"
+
+# Professional Links
+links:
+  linkedin: "https://linkedin.com/in/yourprofile"
+  portfolio: "https://yourportfolio.com"
+  github: "https://github.com/yourusername"
+  # Optional additional links:
+  # ai_portfolio: "https://ai.yourportfolio.com"
+  # blog: "https://yourblog.com"
+
+# Work Authorization
+authorization:
+  authorized_to_work_us: "Yes"  # or "No"
+  us_citizen: "Yes"  # or "No"
+  require_sponsorship: "No"  # or "Yes"
+  require_visa: "No"  # or "Yes"
+
+# Experience & Education
+experience:
+  years_of_experience: "X"
+  years_of_experience_range: "X+"
+  current_title: "Your Current Title"
+  current_company: "Your Current Company"
+  highest_degree: "Bachelor's Degree"  # or Master's, PhD, etc.
+  degree_type: "Bachelor of Science"  # or Arts, Engineering, etc.
+  field_of_study: "Your Field"
+  university: "Your University"
+  graduation_year: "20XX"
+  graduation_honors: ""  # e.g., "Cum Laude", "Magna Cum Laude"
+
+# Availability
+availability:
+  start_date: "2 weeks notice"
+  available_immediately: "No"  # or "Yes"
+  notice_period: "2 weeks"
+  notice_period_days: "14"
+
+# Demographics (only fill if required/requested - these are optional)
+demographics:
+  gender: ""  # Optional
+  ethnicity: ""  # Optional
+  race: ""  # Optional
+  veteran_status: "No"
+  veteran_status_full: "I am not a protected veteran"
+  disability_status: "No"
+  disability_status_full: "I do not have a disability"
+
+# Salary
+salary:
+  expectation_text: "Negotiable based on total compensation"
+  minimum_remote: "100000"  # Your minimum for remote
+  minimum_hybrid: "120000"  # Your minimum for hybrid
+  desired_remote: "130000"  # Your desired for remote
+  desired_hybrid: "150000"  # Your desired for hybrid
+  currency: "USD"
+
+# Relocation
+relocation:
+  willing_to_relocate: "Yes, for hybrid roles in [Your City]"
+  preferred_locations:
+    - "Remote"
+    - "Your City, State"
+  willing_to_travel: "Yes, up to 25%"  # Adjust percentage as needed
+
+# Work Preferences
+preferences:
+  work_arrangement: "Remote preferred, open to hybrid (max X days/week)"
+  employment_type: "Full-time"
+  contract_to_hire: "Yes"  # or "No"
+
+# Common Questions & Answers
+common_questions:
+  how_did_you_hear:
+    - "LinkedIn"
+    - "Job board"
+    - "Company website"
+
+  why_interested: |
+    I'm excited about this opportunity because it aligns perfectly with my passion for
+    [relevant area]. The company's focus on [company focus] and the technical challenges
+    described in this role match my expertise in [your expertise].
+
+  why_leaving: |
+    I'm looking for new challenges that will allow me to leverage my [key skill]
+    expertise at a larger scale. I want to join a team where I can contribute to
+    [goal] while continuing to grow as an engineer.
+
+  greatest_strength: |
+    My ability to [key strength]. I've led initiatives that [achievement with impact]
+    and [another achievement].
+
+  greatest_weakness: |
+    I sometimes [weakness]. I've learned to balance this by [how you address it].
+
+  where_see_yourself_5_years: |
+    I see myself [career goal]. I want to be at the forefront of [industry/technology
+    trend] and [leadership or technical aspiration].
+
+# Technical Questions
+technical:
+  primary_languages:
+    - "Language 1"
+    - "Language 2"
+    - "Language 3"
+
+  frameworks:
+    - "Framework 1"
+    - "Framework 2"
+    - "Framework 3"
+
+  databases:
+    - "Database 1"
+    - "Database 2"
+
+  cloud:
+    - "Cloud Provider (services you know)"
+
+  tools:
+    - "Tool 1"
+    - "Tool 2"
+    - "Tool 3"
+
+  technical_summary: |
+    Brief summary of your technical expertise that can be used in applications.
+    Include years of experience, key technologies, and notable projects.
+
+# References
+references:
+  available: "Yes, upon request"
+  can_contact_current_employer: "Please contact me before reaching out"
+
+# Cover Letter Source Text (for agents to reference)
+cover_letter_hooks:
+  primary_focus: |
+    As someone who has [primary achievement], I'm excited to bring my
+    [key expertise] to your team.
+
+  secondary_focus: |
+    With X+ years of [experience type] and expertise in [technologies],
+    I'm well-positioned to contribute immediately.
+
+  leadership_focus: |
+    I've led [teams/projects] and [achievement], combining technical
+    excellence with mentorship and collaboration.

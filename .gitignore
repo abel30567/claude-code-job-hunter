@@ -1,0 +1,48 @@
+# Credentials - NEVER commit
+config/credentials.json
+
+# Database
+data/*.db
+data/*.db-journal
+
+# Generated files
+output/resumes/*
+output/cover_letters/*
+!output/resumes/.gitkeep
+!output/cover_letters/.gitkeep
+
+# Logs
+logs/*.log
+
+# State (optional - may want to track)
+# state/ralph-state.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Screenshots and temporary files
+*.png
+*.tmp
+
+# Local development
+.env
+.env.local
